@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f1eb">
+    <title>Portfolio - Johann LUCAS</title>
+    <meta name="description" content="Portfolio de Johann Lucas, étudiant en BTS SIO spécialisé en développement web et cybersécurité.">
+    <link rel="icon" type="image/png" href="images/Logo_menu.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/Logo_menu.png" alt="" width="60" height="60">
+            <span>JohannDev</span>
+        </a>
+
+        <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="site-nav" class="nav" aria-label="Navigation principale">
+            <ul class="nav-list">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#experience">Expérience</a></li>
+                    <li><a href="#projet">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                <li>
+                    <div class="lang-switch" role="group" aria-label="Language / Langue"><span aria-current="true">FR</span><a href="index-en.html" hreflang="en" lang="en" title="English version">EN</a></div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- Accueil -->
+        <section id="accueil" class="hero">
+            <div class="hero-text" data-aos="fade" data-aos-delay="200">
+                <h1>Étudiant développement web et applicatif</h1>
+                <p>Je m'appelle Johann LUCAS. Anciennement étudiant en BTS SIO, je souhaite poursuivre mon apprentissage dans le développement web et applicatif.</p>
+                <div class="btn-row">
+                    <a class="btn" href="#projet">Voir mes projets</a>
+                    <a class="btn" href="assets/CV2.pdf" download>Téléchargez mon CV</a>
+                </div>
+                <div class="socials">
+                    <a href="https://github.com/johann-lcs" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <img src="images/github.png" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.linkedin.com/in/johann-lucas-8a1825329/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <img src="images/linkedin.png" alt="" width="30" height="30">
+                    </a>
+                </div>
+            </div>
+            <div class="hero-media" data-aos="fade" data-aos-delay="300">
+                <img src="images/Logo_main.png" alt="Logo principal" width="460" height="460">
+            </div>
+        </section>
+
+        <!-- Compétences -->
+        <section id="skills" class="section skills">
+            <h2 class="section-title">Mes Compétences</h2>
+
+            <div class="skills-category" data-aos="fade-up">
+                <h3>Développement &amp; Web</h3>
+                <div class="cards">
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>HTML / CSS</h4></div>
+                            <div class="card-back"><p>Intégration de maquettes, structuration sémantique et création d’interfaces responsive.</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>JavaScript</h4></div>
+                            <div class="card-back"><p>Manipulation du DOM, gestion d’événements et interactions dynamiques côté client.</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>PHP</h4></div>
+                            <div class="card-back"><p>Notions de base : traitement de formulaires, connexion à une base de données (PDO/MySQL).</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>SQL / Bases de données</h4></div>
+                            <div class="card-back"><p>Création de tables, requêtes SELECT/INSERT/UPDATE et modélisation simple (MERISE).</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>WordPress</h4></div>
+                            <div class="card-back"><p>Installation, configuration, personnalisation de thèmes et gestion de contenu.</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>Responsive Design</h4></div>
+                            <div class="card-back"><p>Utilisation de Flexbox et Grid pour adapter les interfaces aux différents écrans.</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>Référencement SEO</h4></div>
+                            <div class="card-back"><p>Optimisation HTML sémantique, balises meta, structure Hn et bonnes pratiques pour améliorer la visibilité d’un site.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-category" data-aos="fade-up">
+                <h3>Systèmes, Réseaux &amp; Cyber</h3>
+                <div class="cards">
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>Debian</h4></div>
+                            <div class="card-back"><p>Administration système et environnement Linux.</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>FTP</h4></div>
+                            <div class="card-back"><p>Configuration FileZilla Server &amp; Client + analyse d’attaque.</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>CTF</h4></div>
+                            <div class="card-back"><p>Résolution de défis cyber et recherche de failles.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-category" data-aos="fade-up">
+                <h3>Outils &amp; Gestion</h3>
+                <div class="cards">
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>Git</h4></div>
+                            <div class="card-back"><p>Versionnage et gestion de projets.</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>PrestaShop</h4></div>
+                            <div class="card-back"><p>Mises à jour, configuration, refonte des pages.</p></div>
+                        </div>
+                    </div>
+                    <div class="card" tabindex="0">
+                        <div class="card-inner">
+                            <div class="card-front"><h4>Outils de Développement</h4></div>
+                            <div class="card-back"><p>VS Code, Node.js, extensions de développement web.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- À propos -->
+        <section id="apropos" class="about">
+            <img src="images/visage.png" alt="Portrait de Johann Lucas" class="portrait" width="160" height="160">
+
+            <div class="about-card">
+                <div class="about-columns">
+                    <div>
+                        <p>Passionné par l’informatique depuis plusieurs années, j’ai orienté mon parcours dès le lycée vers le domaine du numérique en obtenant un BAC STI2D option SIN. Cette formation m’a permis de découvrir les fondamentaux des systèmes informatiques, des réseaux et des technologies embarquées, et a confirmé mon envie de poursuivre dans cette voie.</p>
+                        <p>Après le bac, j’ai choisi de rejoindre un BTS SIO (Services Informatiques aux Organisations) afin de développer des compétences plus concrètes et professionnelles.</p>
+                    </div>
+                    <div>
+                        <p>Suite à l'obtention de mon BTS SIO, j’ai exploré différents domaines : le développement, l’administration réseau et la cybersécurité, à travers des projets pratiques et des mises en situation réelles.</p>
+                        <p>J’ai également effectué deux stages au sein d’entreprises en Ille-et-Vilaine : Hello My Soft et Skyld, où j’ai renforcé mon autonomie et ma vision du milieu professionnel.</p>
+                    </div>
+                </div>
+
+                <div class="marquee" aria-label="Technologies">
+                    <div class="marquee-track">
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>HTML5</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>CSS3</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>JavaScript</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>PHP</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>Python</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>Debian</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>WordPress</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>SQL</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>NoSQL</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>MariaDB</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>Git</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>GitHub</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>GitLab</h3>
+                        </div>
+                        <div class="skill-slide">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="" width="50" height="50" loading="lazy">
+                            <h3>VS Code</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expériences -->
+        <section id="experience" class="section experience">
+            <h2 class="section-title">Expériences professionnelles</h2>
+            <div class="experience-grid" data-aos="fade-up">
+                <a class="experience-card" href="experience-pro.html#HelloMySoft">
+                    <div class="experience-image">
+                        <img src="images/logo_hellomysoft.png" alt="Hello My Soft" loading="lazy">
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-date">2024</span>
+                        <h3>Stage Développeur</h3>
+                        <p>Entreprise d'expertise logicielle &amp; Web sur mesure.</p>
+                        <div class="experience-icon" aria-hidden="true">+</div>
+                    </div>
+                </a>
+                <a class="experience-card" href="experience-pro.html#Skyld">
+                    <div class="experience-image">
+                        <img src="images/skyldai_logo.png" alt="Skyld" loading="lazy">
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-date">2025</span>
+                        <h3>Stage Développeur</h3>
+                        <p>Start-up développant des solutions de cybersécurité pour protéger les modèles d’IA.</p>
+                        <div class="experience-icon" aria-hidden="true">+</div>
+                    </div>
+                </a>
+                <a class="experience-card" href="experience-pro.html#Commune">
+                    <div class="experience-image">
+                        <img src="images/commune_de_montfort_sur_meu.png" alt="Commune de Montfort-sur-Meu" loading="lazy">
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-date">2024</span>
+                        <h3>Employé communal</h3>
+                        <p>Service municipal chargé de l’entretien des espaces publics de la commune.</p>
+                        <div class="experience-icon" aria-hidden="true">+</div>
+                    </div>
+                </a>
+                <a class="experience-card" href="experience-pro.html#SuperU">
+                    <div class="experience-image">
+                        <img src="images/superU_logo.png" alt="Super U" loading="lazy">
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-date">2025</span>
+                        <h3>Employé de mise en rayon</h3>
+                        <p>Grande surface de distribution où j’ai assuré la mise en rayon et la gestion des produits.</p>
+                        <div class="experience-icon" aria-hidden="true">+</div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Projets -->
+        <section id="projet" class="section projects">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="project-cards" data-aos="fade-up">
+
+                <article class="project-card">
+                    <h3><a href="https://terminal-portfolio1.netlify.app" target="_blank" rel="noopener noreferrer">Portfolio Terminal Interactif</a></h3>
+                    <ul>
+                        <li>Site développé en HTML/CSS/JS simulant un terminal Linux</li>
+                        <li>Gestion d’historique de commandes</li>
+                        <li>Effet machine à écrire en JavaScript</li>
+                    </ul>
+                </article>
+
+                <article class="project-card">
+                    <h3><a href="https://johann-lcs.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Portfolio classique</a></h3>
+                    <ul>
+                        <li>Site développé en HTML/CSS/JS</li>
+                        <li>Meilleur rendu si aucune connaissance en Linux</li>
+                    </ul>
+                </article>
+
+                <article class="project-card">
+                    <h3>Projets académiques BTS</h3>
+                    <ul>
+                        <li>Mini applications web dynamiques</li>
+                        <li>Manipulation BDD (bases SQL)</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-block">
+                <h3>Johann LUCAS</h3>
+                <p>Développeur web & passionné de cybersécurité</p>
+                <p class="copyright">© 2026 Johann LUCAS — Tous droits réservés</p>
+            </div>
+
+            <div class="footer-block">
+                <h3>Liens rapides</h3>
+                <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#experience">Expérience</a></li>
+                        <li><a href="#projet">Projets</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-block">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:johannlucas132@gmail.com">Email</a></li>
+                    <li><a href="https://github.com/johann-lcs" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/johann-lucas-8a1825329/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+</body>
+
+</html>
